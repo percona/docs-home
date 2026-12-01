@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="operators" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.1 adds PostgreSQL 19 {.title}
+
+Run PostgreSQL 19 on Kubernetes with Percona Distribution for PostgreSQL 19.0.1. Pause and resume operations work with PgBouncer 1.26. This release also includes security fixes and updated component images.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-postgresql-3.1.1.md){:target="_blank"}
+
+<span style="float: right;">December 1, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="pmm" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-pmm:</span> PMM 3.11.0: Slow query alerts and smarter Advisors {.title}
