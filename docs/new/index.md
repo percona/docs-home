@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="operators" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.1 adds PostgreSQL 19 {.title}
+
+Run PostgreSQL 19 on Kubernetes with Percona Distribution for PostgreSQL 19.0.1. Pause and resume operations work with PgBouncer 1.26. This release also includes security fixes and updated component images.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-postgresql-3.1.1.md){:target="_blank"}
+
+<span style="float: right;">December 1, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="pmm" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-pmm:</span> PMM 3.11.0: Slow query alerts and smarter Advisors {.title}
@@ -56,38 +71,5 @@ Upgrade for upstream security fixes and improved AWS IAM authentication for assu
 
 </div>
 </div>
-
-<div data-banner="mongodb" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.0 has been released {.title}
-
-Choose the write concern for target data writes and optionally skip chunk pre-splitting during clone. This release also improves recovery and high availability.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/MongoDB/pcsm-1.1.0-release.md){:target="_blank"}
-
-<span style="float: right;">November 9, 2026</span>
-
-</div>
-</div>
-
-<div data-banner="mongodb" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Search for MongoDB 1.70.5-3 is generally available {.title}
-
-Full-text search, vector search, and automatic embedding are now supported for production use. This release also adds Hugging Face Inference API as an automatic embedding provider.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/MongoDB/ps4m-1.70.5-3-release.md){:target="_blank"}
-
-<span style="float: right;">October 29, 2026</span>
-
-</div>
-</div>
-
-
-
 
 </div>
