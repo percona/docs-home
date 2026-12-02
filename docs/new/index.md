@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="mongodb" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Search for MongoDB 1.79.1-4 adds SBOMs and security updates {.title}
+
+Get CycloneDX 1.6 SBOMs with tarballs and packages, or inspect the SBOM attached to Docker images. This release also updates vulnerable Java components and adds Ubuntu 26.04 and Debian 13 packages.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/MongoDB/ps4m-1.79.1-4-release.md){:target="_blank"}
+
+<span style="float: right;">December 2, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="operators" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.1 adds PostgreSQL 19 {.title}
@@ -57,19 +72,6 @@ Upgrade for critical and high-severity security fixes. Version 8.3.17-5 also imp
 </div>
 </div>
 
-<div data-banner="mongodb" markdown>
 
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB 7.0.48-25 and 8.0.38-16 have been released {.title}
-
-Upgrade for upstream security fixes and improved AWS IAM authentication for assumed roles in GovCloud and China.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-7.0.48-25-and-8.0.38-16-release.md){:target="_blank"}
-
-<span style="float: right;">November 13, 2026</span>
-
-</div>
-</div>
 
 </div>
