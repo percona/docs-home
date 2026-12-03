@@ -131,7 +131,7 @@ hide:
           Percona Packages for Valkey
         </h3>
         <p>
-          Install Valkey from Percona packages and migrate from Redis.
+          Install and run Valkey with Percona-built packages for popular Linux distributions.
         </p>
       </a>
     </div>
