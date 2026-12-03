@@ -16,7 +16,7 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB 9.0.8-1 is available as a Technical Preview {.title}
 
-Explore Percona's first 9.0 release, based on MongoDB 9.0.8. Evaluate updated Percona Memory Engine configuration and inspect SBOMs included with packages, Docker images, and tarballs. This Technical Preview is for testing, not production.
+Try Percona Server for MongoDB 9.0.8-1, the first release in Percona’s 9.0 series. Explore the updated Percona Memory Engine settings and inspect SBOMs included with packages, Docker images, and tarballs. This Technical Preview is for testing only, not production.
 
 <div class="actions" markdown>
 
