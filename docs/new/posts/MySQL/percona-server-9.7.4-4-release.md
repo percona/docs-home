@@ -27,8 +27,6 @@ Percona Server for MySQL 9.7.4-4 introduces the following new features and impro
 
 * Adds the `Innodb_hnsw_memory_used` status variable. This variable shows the memory that all HNSW vector index graphs use.
 
-* Fixes several vector index problems. A search with `LIMIT n` could return fewer than `n` rows. A failed `INSERT` could mark the index as corrupt after a restart. Percona XtraBackup could create a backup that failed during `--prepare`.
-
 * Adds the [Keyring Encrypted File component](https://docs.percona.com/percona-server/9.7/use-percona-keyring-encrypted-file.html){:target="_blank"} (`component_percona_keyring_encrypted_file`).
 
 * Adds support for proxied users with long group names or IDs in the OpenID Connect (OIDC) plugin. The plugin also includes an installation script. Find more information in [OpenID Connect authentication](https://docs.percona.com/percona-server/9.7/openid-connect-authentication.html){:target="_blank"}.
