@@ -1,7 +1,7 @@
 ---
-date: 2026-12-10
+date: 2026-12-07
 description: >
-  Percona Server for MySQL 9.7.4-4 has been released on Thursday, December 10, 2026.
+  Percona Server for MySQL 9.7.4-4 has been released on Monday, December 7, 2026.
 authors: [alina-derkach-oaza]
 categories:
   - MySQL
@@ -13,7 +13,7 @@ tags:
 
 <!-- more -->
 
-[Percona Server for MySQL 9.7.4-4](https://docs.percona.com/percona-server/9.7/index.html){:target="_blank"} has been released on Thursday, December 10, 2026.
+[Percona Server for MySQL 9.7.4-4](https://docs.percona.com/percona-server/9.7/index.html){:target="_blank"} has been released on Monday, December 7, 2026.
 
 Try it out using the [Quickstart guide](https://docs.percona.com/percona-server/9.7/quickstart-overview.html){:target="_blank"}.
 
