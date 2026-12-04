@@ -2,7 +2,7 @@
 date: 2026-12-10
 description: >
   Percona Server for MySQL 9.7.4-4 has been released on Thursday, December 10, 2026.
-authors: [patrickbirch]
+authors: [alina-derkach-oaza]
 categories:
   - MySQL
 tags:
