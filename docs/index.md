@@ -111,4 +111,30 @@ hide:
     </div>
   </section>
 
+  <!--Key-value theme-->
+
+  <section class="splash">
+    <!--Intro-->
+    <div class="splash-intro">
+      <h2>
+        Key-value stores
+      </h2>
+      <p>
+        Percona Packages for Valkey are an easy way to install Valkey, the open source, high-performance key-value store. Click to get started with Valkey using Percona-built packages.
+      </p>
+    </div>
+    <!--Links-->
+    <div class="splash-links">
+      <a href="https://docs.percona.com/valkey/index.html" class="splash-card">
+        <img src="assets/logo-valkey.svg" alt="Percona Packages for Valkey logo" />
+        <h3>
+          Percona Packages for Valkey
+        </h3>
+        <p>
+          Install and run Valkey with Percona-built packages for popular Linux distributions.
+        </p>
+      </a>
+    </div>
+  </section>
+
 </div>
