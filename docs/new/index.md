@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="operators" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.2 includes security fixes and updated images {.title}
+
+Fixes for security vulnerabilities, plus updated images for Percona Distribution for PostgreSQL, pgBouncer, and pgBackRest.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-postgresql-3.1.2.md){:target="_blank"}
+
+<span style="float: right;">December 10, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="mongodb" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.2.0 and Percona Backup for MongoDB 2.18.0 have been released {.title}
