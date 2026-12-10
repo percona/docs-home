@@ -14,7 +14,7 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-banner="mongodb" markdown>
 
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.1 and Percona Backup for MongoDB 2.17.1 {.title}
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.1 and Percona Backup for MongoDB 2.17.1 are now available {.title}
 
 Percona ClusterSync for MongoDB and Percona Backup for MongoDB now ship SBOMs that Red Hat certification scans can read. The backup release also includes dependency updates that address security issues in packaged binaries.
 
