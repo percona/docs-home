@@ -29,6 +29,21 @@ Percona ClusterSync for MongoDB and Percona Backup for MongoDB now ship SBOMs th
 
 <div data-banner="mongodb" markdown>
 
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB 9.0.8-1 is available as a Technical Preview {.title}
+
+Try Percona Server for MongoDB 9.0.8-1, the first release in Percona’s 9.0 series. Explore the updated Percona Memory Engine settings and inspect SBOMs included with packages, Docker images, and tarballs. This Technical Preview is for testing only, not production.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-9.0.8-1-release.md){:target="_blank"}
+
+<span style="float: right;">December 3, 2026</span>
+
+</div>
+</div>
+
+<div data-banner="mongodb" markdown>
+
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Search for MongoDB 1.79.1-4 adds SBOMs and security updates {.title}
 
 Get CycloneDX 1.6 SBOMs with tarballs and packages, or inspect the SBOM attached to Docker images. This release also updates vulnerable Java components and adds Ubuntu 26.04 and Debian 13 packages.
