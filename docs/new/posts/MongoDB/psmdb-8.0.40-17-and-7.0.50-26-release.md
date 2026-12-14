@@ -21,4 +21,4 @@ Both releases include MongoDB Shell 2.14.3 and MongoDB Database Tools 100.20.1. 
 | Release | Release notes | Upgrade guide |
 | --- | --- | --- |
 | 8.0.40-17 | [8.0.40-17 release notes](https://docs.percona.com/percona-server-for-mongodb/8.0/release_notes/8.0.40-17.html){:target="_blank"} | [Upgrade to 8.0.40-17](https://docs.percona.com/percona-server-for-mongodb/8.0/install/minor-upgrade.html){:target="_blank"} |
-| 7.0.50-26 | [7.0.50-26 release notes](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.50-26.html){:target="_blank"} | [Upgrade within the 7.0 series](https://docs.percona.com/percona-server-for-mongodb/7.0/install/minor-upgrade.html){:target="_blank"} |
+| 7.0.50-26 | [7.0.50-26 release notes](https://docs.percona.com/percona-server-for-mongodb/7.0/release_notes/7.0.50-26.html){:target="_blank"} | [Upgrade to 7.0.50-26](https://docs.percona.com/percona-server-for-mongodb/7.0/install/minor-upgrade.html){:target="_blank"} |
