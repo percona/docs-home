@@ -27,21 +27,6 @@ New clusters use Percona Server for MongoDB 8.3. Shrink oversized volumes, resto
 </div>
 </div>
 
-<div data-banner="operators" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.2 includes security fixes and updated images {.title}
-
-Fixes for security vulnerabilities, plus updated images for Percona Distribution for PostgreSQL, pgBouncer, and pgBackRest.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-postgresql-3.1.2.md){:target="_blank"}
-
-<span style="float: right;">December 10, 2026</span>
-
-</div>
-</div>
-
 <div data-banner="mongodb" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.1 and Percona Backup for MongoDB 2.17.1 are now available {.title}
@@ -83,21 +68,6 @@ Get CycloneDX 1.6 SBOMs with tarballs and packages, or inspect the SBOM attached
 [Read more :material-arrow-right:](../new/posts/MongoDB/ps4m-1.79.1-4-release.md){:target="_blank"}
 
 <span style="float: right;">December 2, 2026</span>
-
-</div>
-</div>
-
-<div data-banner="operators" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.1 adds PostgreSQL 19 {.title}
-
-Run PostgreSQL 19 on Kubernetes with Percona Distribution for PostgreSQL 19.0.1. Pause and resume operations work with PgBouncer 1.26. This release also includes security fixes and updated component images.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-postgresql-3.1.1.md){:target="_blank"}
-
-<span style="float: right;">December 1, 2026</span>
 
 </div>
 </div>
