@@ -29,6 +29,21 @@ New clusters use Percona Server for MongoDB 8.3. Shrink oversized volumes, resto
 
 <div data-banner="mongodb" markdown>
 
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB patch releases are now available {.title}
+
+Percona Server for MongoDB 8.0.40-17, 7.0.50-26, 9.0.9-2, and 8.3.18-6 include upstream MongoDB security fixes. Version 9.0.9-2 is a Technical Preview for testing only.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-december-2026-patch-releases.md){:target="_blank"}
+
+<span style="float: right;">December 15, 2026</span>
+
+</div>
+</div>
+
+<div data-banner="mongodb" markdown>
+
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.1 and Percona Backup for MongoDB 2.17.1 are now available {.title}
 
 Percona ClusterSync for MongoDB and Percona Backup for MongoDB now ship SBOMs that Red Hat certification scans can read. The backup release also includes dependency updates that address security issues in packaged binaries.
