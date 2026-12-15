@@ -14,15 +14,15 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-banner="mongodb" markdown>
 
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB 8.0.40-17 and 7.0.50-26 are now available {.title}
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB 9.0.9-2 and 8.3.18-6 are now available {.title}
 
-Both releases fix upstream MongoDB security vulnerabilities, including issues that affect authorization and server availability. Upgrade to the latest release in your series as soon as possible.
+Both releases include upstream MongoDB security fixes. Version 9.0.9-2 is a Technical Preview for testing only. If you run an earlier 8.3 release, upgrade to 8.3.18-6 as soon as possible.
 
 <div class="actions" markdown>
 
-[Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-8.0.40-17-and-7.0.50-26-release.md){:target="_blank"}
+[Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-9.0.9-2-and-8.3.18-6-release.md){:target="_blank"}
 
-<span style="float: right;">December 14, 2026</span>
+<span style="float: right;">December 15, 2026</span>
 
 </div>
 </div>
