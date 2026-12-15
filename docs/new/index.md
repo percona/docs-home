@@ -14,9 +14,9 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-banner="mongodb" markdown>
 
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Four Percona Server for MongoDB patch releases are now available {.title}
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB patch releases are now available {.title}
 
-Percona Server for MongoDB 9.0.9-2, 8.3.18-6, 8.0.40-17, and 7.0.50-26 include upstream MongoDB security fixes. Version 9.0.9-2 is a Technical Preview for testing only.
+Percona Server for MongoDB 8.0.40-17, 7.0.50-26, 9.0.9-2, and 8.3.18-6 include upstream MongoDB security fixes. Version 9.0.9-2 is a Technical Preview for testing only.
 
 <div class="actions" markdown>
 
