@@ -51,7 +51,7 @@ What's new:
 
 * **Tune how often the Operator checks backups and restores.** Set a separate interval for each in [`BACKUP_RECONCILE_INTERVAL`](https://docs.percona.com/percona-operator-for-mongodb/1.24.0/env-vars-operator.html#backup_reconcile_interval){:target="_blank"} and [`RESTORE_RECONCILE_INTERVAL`](https://docs.percona.com/percona-operator-for-mongodb/1.24.0/env-vars-operator.html#restore_reconcile_interval){:target="_blank"} environment variables. Clusters with many backups send fewer requests to the Kubernetes API.
 
-* **See which containers are still changing during an image upgrade.** The cluster status names the containers that still differ from the new image. You can tell an upgrade that is still rolling from one that is finished. 
+* **See which containers are still changing during an image upgrade.** The cluster status names the containers that still differ from the new image. See [Conditions](https://docs.percona.com/percona-operator-for-mongodb/1.24.0/cr-statuses.html#conditions){:target="_blank"}. You can tell an upgrade that is still rolling from one that is finished. 
 
 * **Telemetry reports the features and platforms you use.** Reports stay anonymous. Percona can see which platforms and features are in use, without data that identifies your system. See [Platform and provider](https://docs.percona.com/percona-operator-for-mongodb/1.24.0/telemetry.html#platform-and-provider){:target="_blank"} and [Features in use](https://docs.percona.com/percona-operator-for-mongodb/1.24.0/telemetry.html#features-in-use){:target="_blank"}.
 
