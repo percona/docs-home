@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="operators" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for MongoDB 1.24.0 adds MongoDB 8.3, storage shrinking, and ClusterSync high availability {.title}
+
+New clusters use Percona Server for MongoDB 8.3. Shrink oversized volumes, restore physical and snapshot backups sooner, and keep Percona ClusterSync for MongoDB replicating through a Pod failure.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-mongodb-1.24.0.md){:target="_blank"}
+
+<span style="float: right;">December 15, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="mongodb" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona Server for MongoDB patch releases are now available {.title}
@@ -71,5 +86,4 @@ Get CycloneDX 1.6 SBOMs with tarballs and packages, or inspect the SBOM attached
 
 </div>
 </div>
-
 </div>
