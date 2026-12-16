@@ -14,6 +14,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-banner="operators" markdown>
 
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for MySQL 1.3.1 with CVE fixes {.title}
+
+This hotfix release includes the security update fixes for CVE-2026-114952 and provides updated images for Percona Server for MySQL cluster.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-mysql-1.3.1.md){:target="_blank"}
+
+<span style="float: right;">December 23, 2026</span>
+
+</div>
+</div>
+
+<div data-banner="operators" markdown>
+
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for PostgreSQL 3.1.2 includes security fixes and updated images {.title}
 
 A new pgBouncer version 1.26.2 includes 10 security issues. PostgreSQL 19 Community is generally available on Kubernetes. A failed backup archive push now keeps the WAL segment so point-in-time recovery can still use it.
@@ -55,21 +70,6 @@ See which queries are waiting on locks and which transaction blocks them, now al
 [Read more :material-arrow-right:](../new/posts/Percona%20Monitoring%20and%20Management/pmm-3.12.0-release.md){:target="_blank"}
 
 <span style="float: right;">December 16, 2026</span>
-
-</div>
-</div>
-
-<div data-banner="operators" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for MongoDB 1.24.0 adds MongoDB 8.3, storage shrinking, and ClusterSync high availability {.title}
-
-New clusters use Percona Server for MongoDB 8.3. Shrink oversized volumes, restore physical and snapshot backups sooner, and keep Percona ClusterSync for MongoDB replicating through a Pod failure.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/Percona%20Operators/operator-for-mongodb-1.24.0.md){:target="_blank"}
-
-<span style="float: right;">December 15, 2026</span>
 
 </div>
 </div>
