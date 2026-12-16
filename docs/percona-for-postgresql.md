@@ -14,7 +14,7 @@ hide:
 
 Explore our Percona Software for PostgreSQL documentation. Find user guides, quickstarts, and how-tos tailored to help you build, deploy, manage, and automate PostgreSQL effectively.
 
-[Documentation](#documentation){.md-button} [Other resources](#other-resources){.md-button}
+[Documentation](#documentation){.md-button} [Other resources](#other-resources){.md-button} [Release lifecycle](https://docs.percona.com/postgresql/latest/release-lifecycle.html){.md-button}
 
 </div>
 </div>
