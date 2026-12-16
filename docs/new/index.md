@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="pmm" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-pmm:</span> PMM 3.12.0: Real-time Query Analytics for MySQL and PostgreSQL {.title}
+
+See which queries are waiting on locks and which transaction blocks them, now also for MySQL and PostgreSQL. This release also spots the hot shard in your MongoDB cluster and monitors MongoDB search.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/Percona%20Monitoring%20and%20Management/pmm-3.12.0-release.md){:target="_blank"}
+
+<span style="float: right;">December 16, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="operators" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for MongoDB 1.24.0 adds MongoDB 8.3, storage shrinking, and ClusterSync high availability {.title}
