@@ -10,6 +10,11 @@ then compares each score with its minimum in ``agent-scores.json``. Pages are
 sampled the same way every run (``--sampling deterministic``), so a score only
 changes when the site does.
 
+AFDocs turns each ``.md`` link in a site's llms.txt into a page URL by dropping
+the extension. Sites that serve their pages only as ``.html`` are listed under
+``url_path_patterns`` in ``agent-scores.json`` with ``"html"``, so AFDocs scores
+the real pages instead of the redirects that clean URLs get there.
+
 Usage::
 
     python checks/agent_scores.py [--report report.md] [--jobs 3]
@@ -32,7 +37,7 @@ import urllib.parse
 import urllib.request
 from collections.abc import Callable, Sequence
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 ROOT = "https://docs.percona.com/"
@@ -41,6 +46,7 @@ MINIMUMS_FILE = HERE / "agent-scores.json"
 AFDOCS = [str(HERE / "node_modules" / ".bin" / "afdocs")]
 SITE_SECTION = "## Documentation home"  # where /llms.txt stops listing products
 LINK_RE = re.compile(r"^- \[([^\]]+)\]\((https://docs\.percona\.com/[^)\s]*)\)", re.MULTILINE)
+URL_PATH_PATTERNS = ("clean", "html", "md")  # values AFDocs accepts for --url-path-pattern
 TIMEOUT = 600  # seconds for one site
 RAISE_BY = 5  # a score this far above its minimum gets a hint to raise the minimum
 
@@ -49,6 +55,7 @@ RAISE_BY = 5  # a score this far above its minimum gets a hint to raise the mini
 class Site:
     name: str
     url: str
+    url_path_pattern: str = ""  # AFDocs --url-path-pattern; empty for its default
 
     @property
     def key(self) -> str:
@@ -113,6 +120,8 @@ def parse_afdocs(site: Site, output: str) -> Score:
 def run_afdocs(site: Site, command: Sequence[str] = AFDOCS, tries: int = 2) -> Score:
     """Score one site. AFDocs exits 1 when any check fails, so the JSON decides, not the exit code."""
     args = [*command, "check", site.url, "--format", "json", "--score", "--sampling", "deterministic", "-q"]
+    if site.url_path_pattern:
+        args += ["--url-path-pattern", site.url_path_pattern]
     score = Score(site, error="not run")
     for _ in range(tries):
         try:
@@ -150,7 +159,12 @@ def _status(score: Score, minimums: dict[str, int]) -> str:
     return "**below minimum**" if score.score < minimum else "ok"
 
 
-def render_report(scores: Sequence[Score], minimums: dict[str, int], comparison: Comparison) -> str:
+def render_report(
+    scores: Sequence[Score],
+    minimums: dict[str, int],
+    comparison: Comparison,
+    unused_patterns: Sequence[str] = (),
+) -> str:
     lines = ["## Agent-readiness scores (AFDocs)", ""]
     if comparison.ok:
         lines.append("Every site scores at or above its minimum.")
@@ -168,7 +182,17 @@ def render_report(scores: Sequence[Score], minimums: dict[str, int], comparison:
         lines += ["", "To keep these scores, set their minimums in `checks/agent-scores.json`:", ""]
         lines += [f"- `{s.site.key}`: {m} -> {s.score}" for s, m in comparison.can_raise]
         lines += [f"- `{s.site.key}`: add {s.score}" for s in comparison.untracked]
-    lines += ["", "Check one site locally: `npx afdocs check <url> --format scorecard --sampling deterministic`"]
+    if unused_patterns:
+        listed = ", ".join(f"`{key}`" for key in unused_patterns)
+        lines += [
+            "",
+            f"`url_path_patterns` in `checks/agent-scores.json` names sites that llms.txt no longer lists: {listed}",
+        ]
+    local = "Check one site locally: `npx afdocs check <url> --format scorecard --sampling deterministic`"
+    if patterned := [s.site for s in scores if s.site.url_path_pattern]:
+        listed = ", ".join(f"`{site.key}` ({site.url_path_pattern})" for site in patterned)
+        local += f", adding `--url-path-pattern <pattern>` for {listed}"
+    lines += ["", local]
     return "\n".join(lines) + "\n"
 
 
@@ -183,6 +207,18 @@ def load_minimums(path: Path) -> dict[str, int]:
     return {str(k): int(v) for k, v in data["minimums"].items()}
 
 
+def load_url_path_patterns(path: Path) -> dict[str, str]:
+    """Sites whose page URLs AFDocs should build another way, by key. Unknown patterns are refused."""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    raw = data.get("url_path_patterns", {})
+    if not isinstance(raw, dict):
+        raise ValueError("url_path_patterns must map site keys to a pattern")
+    patterns = {str(k): str(v) for k, v in raw.items()}
+    if bad := sorted(f"{k}: {v}" for k, v in patterns.items() if v not in URL_PATH_PATTERNS):
+        raise ValueError(f"unknown url_path_patterns ({', '.join(bad)}); use one of {', '.join(URL_PATH_PATTERNS)}")
+    return patterns
+
+
 def main(
     argv: Sequence[str] | None = None,
     fetch_index: Callable[[str], str] = fetch,
@@ -195,11 +231,16 @@ def main(
     args = parser.parse_args(argv)
 
     minimums = load_minimums(args.minimums)
-    sites = product_sites(fetch_index(ROOT + "llms.txt"))
+    patterns = load_url_path_patterns(args.minimums)
+    sites = [
+        replace(site, url_path_pattern=patterns.get(site.key, ""))
+        for site in product_sites(fetch_index(ROOT + "llms.txt"))
+    ]
     with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
         scores = list(pool.map(score_site, sites))
     comparison = compare(scores, minimums)
-    report = render_report(scores, minimums, comparison)
+    unused = sorted(set(patterns) - {site.key for site in sites})
+    report = render_report(scores, minimums, comparison, unused)
 
     sys.stdout.write(report)
     if args.report:

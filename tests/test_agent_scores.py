@@ -105,6 +105,26 @@ def test_run_afdocs_reads_json_even_when_afdocs_exits_1(tmp_path: Path) -> None:
     assert agent_scores.run_afdocs(SERVER, command) == Score(SERVER, 95, "A", ("content-negotiation",))
 
 
+def test_run_afdocs_passes_the_url_path_pattern(tmp_path: Path) -> None:
+    command = fake_afdocs(
+        tmp_path,
+        "import sys\n"
+        "i = sys.argv.index('--url-path-pattern')\n"
+        "assert sys.argv[i + 1] == 'html', sys.argv\n"
+        f"print({afdocs_json(97)!r})\n",
+    )
+    site = Site("PMM", "https://docs.percona.com/percona-monitoring-and-management/3/", "html")
+    assert agent_scores.run_afdocs(site, command).score == 97
+
+
+def test_run_afdocs_leaves_the_default_url_path_pattern(tmp_path: Path) -> None:
+    command = fake_afdocs(
+        tmp_path,
+        f"import sys\nassert '--url-path-pattern' not in sys.argv\nprint({afdocs_json(95)!r})\n",
+    )
+    assert agent_scores.run_afdocs(SERVER, command).score == 95
+
+
 def test_run_afdocs_tries_again_after_a_bad_run(tmp_path: Path) -> None:
     marker = tmp_path / "ran-once"
     command = fake_afdocs(
@@ -181,6 +201,19 @@ def test_render_report_lists_every_site_and_what_to_do() -> None:
     assert "- `new-product`: add 61" in report
 
 
+def test_render_report_names_the_sites_with_a_url_path_pattern() -> None:
+    pmm = Site("PMM", "https://docs.percona.com/percona-monitoring-and-management/3/", "html")
+    s = [Score(HOME, 92, "A"), Score(pmm, 90, "A")]
+    report = agent_scores.render_report(s, {"/": 92}, Comparison())
+    assert "adding `--url-path-pattern <pattern>` for `percona-monitoring-and-management` (html)" in report
+    assert "--url-path-pattern" not in agent_scores.render_report(s[:1], {"/": 92}, Comparison())
+
+
+def test_render_report_names_url_path_patterns_without_a_site() -> None:
+    report = agent_scores.render_report([Score(HOME, 92, "A")], {"/": 92}, Comparison(), ["old-product"])
+    assert "names sites that llms.txt no longer lists: `old-product`" in report
+
+
 def test_render_report_when_all_is_well() -> None:
     s = [Score(HOME, 92, "A")]
     report = agent_scores.render_report(s, {"/": 92}, Comparison())
@@ -197,6 +230,32 @@ def test_minimums_file_in_the_repo_is_valid() -> None:
     assert all(0 <= v <= 100 for v in minimums.values())
 
 
+def test_url_path_patterns_in_the_repo_are_valid() -> None:
+    patterns = agent_scores.load_url_path_patterns(agent_scores.MINIMUMS_FILE)
+    minimums = agent_scores.load_minimums(agent_scores.MINIMUMS_FILE)
+    assert set(patterns) <= set(minimums)
+
+
+def test_url_path_patterns_are_optional(tmp_path: Path) -> None:
+    path = tmp_path / "minimums.json"
+    path.write_text(json.dumps({"minimums": {"/": 90}}))
+    assert agent_scores.load_url_path_patterns(path) == {}
+
+
+def test_url_path_patterns_must_be_a_mapping(tmp_path: Path) -> None:
+    path = tmp_path / "minimums.json"
+    path.write_text(json.dumps({"minimums": {"/": 90}, "url_path_patterns": ["proxysql"]}))
+    with pytest.raises(ValueError, match="must map"):
+        agent_scores.load_url_path_patterns(path)
+
+
+def test_unknown_url_path_pattern_is_refused(tmp_path: Path) -> None:
+    path = tmp_path / "minimums.json"
+    path.write_text(json.dumps({"minimums": {"/": 90}, "url_path_patterns": {"proxysql": "htm"}}))
+    with pytest.raises(ValueError, match="proxysql: htm"):
+        agent_scores.load_url_path_patterns(path)
+
+
 @pytest.mark.parametrize(("home_score", "exit_code"), [(95, 0), (80, 1)])
 def test_main(
     home_score: int,
@@ -206,7 +265,7 @@ def test_main(
     capsys: pytest.CaptureFixture[str],
 ) -> None:
     minimums = tmp_path / "minimums.json"
-    minimums.write_text(json.dumps({"minimums": {"/": 90}}))
+    minimums.write_text(json.dumps({"minimums": {"/": 90}, "url_path_patterns": {"proxysql": "html", "gone": "html"}}))
     summary = tmp_path / "summary.md"
     monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(summary))
     fetched: list[str] = []
@@ -215,7 +274,10 @@ def test_main(
         fetched.append(url)
         return INDEX
 
+    patterns: dict[str, str] = {}
+
     def score_site(site: Site) -> Score:
+        patterns[site.key] = site.url_path_pattern
         return Score(site, home_score if site == HOME else 70, "B")
 
     report = tmp_path / "report.md"
@@ -227,6 +289,8 @@ def test_main(
     out = capsys.readouterr().out
     assert out == report.read_text() == summary.read_text()
     assert out.count("| [") == 4  # the home and three product sites
+    assert patterns == {"/": "", "percona-server": "", "percona-distribution-for-mysql": "", "proxysql": "html"}
+    assert "no longer lists: `gone`" in out
 
 
 def test_fetch_sends_a_user_agent(monkeypatch: pytest.MonkeyPatch) -> None:
