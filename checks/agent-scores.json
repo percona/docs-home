@@ -1,5 +1,10 @@
 {
   "_comment": "Minimum AFDocs score per site: the first folder of its URL, or / for docs.percona.com. A score below its minimum opens an issue. Raise a minimum when a site improves, as the daily report suggests.",
+  "_comment_url_path_patterns": "Sites that serve pages only as .html, where a clean URL (llms.txt .md link minus .md) redirects to a missing page. AFDocs builds their page URLs with .html instead (--url-path-pattern html).",
+  "url_path_patterns": {
+    "percona-monitoring-and-management": "html",
+    "percona-operator-for-mongodb": "html"
+  },
   "minimums": {
     "/": 90,
     "percona-backup-mongodb": 71,
