@@ -15,7 +15,7 @@ tags:
 
 We're excited to announce the release of [Percona Monitoring and Management](https://docs.percona.com/percona-monitoring-and-management/3/index.html){:target="_blank"} 3.12.0, available since Wednesday, December 16, 2026.
 
-This release brings **Real-time Query Analytics to MySQL and PostgreSQL**, helps you **spot the hot shard** in a sharded MongoDB cluster, and tells you when **MongoDB search** stops working.
+This release brings **Real-time Query Analytics to MySQL and PostgreSQL**, helps you **spot the hot shard** in a sharded MongoDB cluster, and adds **health monitoring for Percona Search for MongoDB**.
 
 It also adds support for MongoDB 8.3, shows each channel of a multi-source MySQL replica, and fixes vulnerabilities in Grafana, Go, the Valkey exporter and PMM Dump. Before you upgrade, check the [breaking changes](https://docs.percona.com/percona-monitoring-and-management/3/release-notes/3.12.0.html#breaking-changes){:target="_blank"}.
 
