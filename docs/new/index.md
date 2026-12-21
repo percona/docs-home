@@ -18,13 +18,17 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 Percona ClusterSync for MongoDB checks feature compatibility at startup. Percona Backup for MongoDB adds selective point-in-time recovery for sharded clusters.
 
-??? info "What changes when you start a migration?"
+??? info "Percona ClusterSync for MongoDB 1.2.0 highlights"
 
-    By default, the migration stops before copying data if a database it needs to write to already exists on the target. You can also map a source database to a different name on the target.
+    - Checks the source and target **feature compatibility versions (FCVs)** at startup.
+    - **Stops before copying data** by default if a target database the run needs to write to already exists.
+    - Lets you **replicate a source database under a different name** on the target.
 
-??? info "What changes for backups and restores?"
+??? info "Percona Backup for MongoDB 2.18.0 highlights"
 
-    Restore selected databases or collections on a sharded cluster to a specific point in time. For Azure Blob Storage backups, use Microsoft Entra ID to authenticate without a storage account key.
+    - Adds **selective point-in-time recovery** for sharded clusters. Percona tested it on Percona Server for MongoDB 7.0 and 8.0. Version 9.0 is unsupported for this feature.
+    - Uses **Microsoft Entra ID** to authenticate to Azure Blob Storage without a storage account key.
+    - **Replays oplog chunks in chronological order** during logical restores so older operations cannot overwrite newer changes.
 
 <div class="actions" markdown>
 
