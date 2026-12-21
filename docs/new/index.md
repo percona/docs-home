@@ -16,7 +16,7 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.2.0 and Percona Backup for MongoDB 2.18.0 have been released {.title}
 
-Percona ClusterSync for MongoDB checks MongoDB feature compatibility at startup. By default, it stops before copying data if a target database it needs to write to already exists. Percona Backup for MongoDB adds selective point-in-time recovery for sharded clusters and supports Microsoft Entra ID authentication for Azure Blob Storage backups without a storage account key.
+Percona ClusterSync for MongoDB checks feature compatibility at startup and, by default, stops before copying data if a database it needs to write to already exists on the target. With Percona Backup for MongoDB, you can restore just the databases or collections you need on a sharded cluster to a specific point in time. You can also back up to Azure Blob Storage using Microsoft Entra ID without storing a storage account key.
 
 <div class="actions" markdown>
 
