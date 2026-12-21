@@ -16,16 +16,9 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.2.0 and Percona Backup for MongoDB 2.18.0 have been released {.title}
 
-#### PCSM 1.2.0 highlights
+**PCSM** checks feature compatibility at startup. By default, it stops before copying data if a target database it needs already exists.
 
-- **Check compatibility at startup.** PCSM compares the MongoDB feature compatibility versions (FCVs) of the source and target.
-- **Protect existing target data.** By default, PCSM stops before copying data if a target database it needs already exists.
-- **Choose a different target database name** when replicating a source database.
-
-#### PBM 2.18.0 highlights
-
-- **Restore selected databases or collections** on a sharded cluster to a specific point in time. Percona tested this on Percona Server for MongoDB 7.0 and 8.0. Version 9.0 is unsupported for this feature.
-- **Back up to Azure Blob Storage without a storage account key** using Microsoft Entra ID.
+**PBM** adds selective point-in-time recovery for sharded clusters, tested on Percona Server for MongoDB 7.0 and 8.0. It also supports Azure Blob Storage authentication with Microsoft Entra ID without a storage account key.
 
 <div class="actions" markdown>
 
