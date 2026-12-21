@@ -12,6 +12,21 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 <div data-grid markdown>
 
+<div data-banner="mongodb" markdown>
+
+### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.2.0 and Percona Backup for MongoDB 2.18.0 have been released {.title}
+
+ClusterSync checks MongoDB feature compatibility at startup and stops on target database collisions by default. Backup adds selective point-in-time recovery for sharded clusters and changes how full logical restores handle existing destination data.
+
+<div class="actions" markdown>
+
+[Read more :material-arrow-right:](../new/posts/MongoDB/pcsm-1.2.0-and-pbm-2.18.0-release.md){:target="_blank"}
+
+<span style="float: right;">December 21, 2026</span>
+
+</div>
+</div>
+
 <div data-banner="pmm" markdown>
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-pmm:</span> PMM 3.12.0: Real-time Query Analytics for MySQL and PostgreSQL {.title}
@@ -53,21 +68,6 @@ Percona Server for MongoDB 8.0.40-17, 7.0.50-26, 9.0.9-2, and 8.3.18-6 include u
 [Read more :material-arrow-right:](../new/posts/MongoDB/psmdb-december-2026-patch-releases.md){:target="_blank"}
 
 <span style="float: right;">December 15, 2026</span>
-
-</div>
-</div>
-
-<div data-banner="mongodb" markdown>
-
-### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.1.1 and Percona Backup for MongoDB 2.17.1 are now available {.title}
-
-Percona ClusterSync for MongoDB and Percona Backup for MongoDB now ship SBOMs that Red Hat certification scans can read. The backup release also includes dependency updates that address security issues in packaged binaries.
-
-<div class="actions" markdown>
-
-[Read more :material-arrow-right:](../new/posts/MongoDB/pcsm-1.1.1-and-pbm-2.17.1-release.md){:target="_blank"}
-
-<span style="float: right;">December 10, 2026</span>
 
 </div>
 </div>
