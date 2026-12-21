@@ -16,7 +16,7 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-mongodb:</span> Percona ClusterSync for MongoDB 1.2.0 and Percona Backup for MongoDB 2.18.0 have been released {.title}
 
-Percona ClusterSync for MongoDB checks MongoDB feature compatibility at startup. By default, it stops before copying data if a target database it needs to write to already exists. Percona Backup for MongoDB adds selective point-in-time recovery for sharded clusters. A full logical restore now drops existing destination databases, except `admin`, `config`, and `local`.
+Percona ClusterSync for MongoDB checks MongoDB feature compatibility at startup. By default, it stops before copying data if a target database it needs to write to already exists. Percona Backup for MongoDB adds selective point-in-time recovery for sharded clusters and supports Microsoft Entra ID authentication for Azure Blob Storage backups without a storage account key.
 
 <div class="actions" markdown>
 
