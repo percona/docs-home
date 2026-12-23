@@ -16,7 +16,7 @@ Only interested in one product? Subscribe to its feed: [MongoDB](/feed_rss_mongo
 
 ### <span style="font-size:1.875em;margin-right:0.125em">:percona-operators:</span> Percona Operator for MySQL 1.3.1 with CVE fixes {.title}
 
-This hotfix release includes the security update fixes for CVE-2026-114952 and provides updated images for Percona Server for MySQL cluster.
+This hotfix release includes the security update fixes for CVE-2026-114952 and provides updated images for Percona Server for MySQL clusters.
 
 <div class="actions" markdown>
 
