@@ -6,6 +6,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "afdocs": "0.23.0"
+    "afdocs": "0.24.0"
   }
 }
